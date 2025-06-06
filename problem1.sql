@@ -1,0 +1,1 @@
+create table song(id int Primary key,title varchar(100),artist varchar(100));
